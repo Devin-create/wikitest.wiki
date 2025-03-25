@@ -7,7 +7,7 @@ Dieses Wiki ist eine kleine Doku zur Verwendung von GitHub Wikis.
 
 Hier ist das Bild, welches auch im unteren Code vorhanden ist:
 
-![Lizenzfreies Bild]!(https://upload.wikimedia.org/wikipedia/commons/3/3a/Cat03.jpg)
+![Lizenzfreies Bild]!(https://www.istockphoto.com/resources/images/PhotoFTLP/P4-NOV-iStock-2165931620.jpg)
 
 **Bildbeschreibung:** Ein lizenzfreies Bild von iStock.
 
