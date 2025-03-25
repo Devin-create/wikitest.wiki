@@ -3,6 +3,13 @@ Dieses Wiki ist eine kleine Doku zur Verwendung von GitHub Wikis.
 - Es enthält eine HTML-Datei aus einem Gist.  
 - Ein lizenzfreies Bild von iStock wird ebenfalls aus dem Gist hinzugefügt.  
 - Ziel ist es, GitHub Wikis besser zu verstehen und ihre Funktionen zu testen.
+## Bild aus dem Gist
+
+Hier ist das Bild, welches auch im unteren Code vorhanden ist:
+
+![Lizenzfreies Bild]!(https://www.istockphoto.com/resources/images/PhotoFTLP/P4-NOV-iStock-2165931620.jpg)
+
+**Bildbeschreibung:** Ein lizenzfreies Bild von iStock.
 
 ## HTML-Code aus dem Gist
 
@@ -23,12 +30,6 @@ Hier ist der HTML-Code aus dem Gist:
 </body>
 </html>
 
-## Bild aus dem Gist
 
-Hier ist das Bild, welches auch im obigen Code vorhanden ist:
-
-![Lizenzfreies Bild]!(https://www.istockphoto.com/resources/images/PhotoFTLP/P4-NOV-iStock-2165931620.jpg)
-
-**Bildbeschreibung:** Ein lizenzfreies Bild von iStock.
 
 
